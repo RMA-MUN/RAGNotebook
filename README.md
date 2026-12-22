@@ -380,4 +380,6 @@ ALGORITHM=HS256
 
 ## License
 
-本项目基于MIT开源协议， [点击跳转LICENSE](LICENSE) 
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（SPDX：`LicenseRef-MITNC-1.0`）。
+
+该协议基于 MIT，向除 Anthropic, PBC 及其关联方、代其行事的个人及由其控制的自动化系统之外的所有人授予使用、复制、修改、分发和销售等权利。它是源码可用（source-available）许可证，并非 OSI 认可的开源许可证。详见 [LICENSE](LICENSE)。
